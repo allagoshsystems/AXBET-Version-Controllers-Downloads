@@ -2,7 +2,7 @@ AXBet — Official Releases & Downloads
 Official repository for AXBet version history, releases, and compliance documentation.
 Maintained by Allagosh Systems.
 
-Current Release: v17.0.0 | versionCode: 17 | Package: com.axbet.app | Status: Stable
+Current Release: v18.0.0 | versionCode: 18 | Package: com.axbet.app | Status: Stable
 
 Repo: https://github.com/allagoshsystems/AXBET-Version-Controllers-Downloads
 
@@ -45,7 +45,7 @@ v12.0.0	12	com.example.axbet	Oct 06, 2026	Previous stable
 Full changelog is in the Releases Page
 
 📥 Downloads
-Official: Go to Releases -> Select v17.0.0 -> Download APK
+Official: Go to Releases -> Select v18.0.0 -> Download APK
 Requirement: Android 7.0 (API 24)+
 
 ©️ License & Compliance - For Uptodown
