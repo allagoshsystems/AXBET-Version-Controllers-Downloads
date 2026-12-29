@@ -1,8 +1,9 @@
 AXBet - Third Party Notices
-Version: 15.0.0 (versionCode 15)
+Version scope: Historical dependency inventory (originally recorded for v15; not yet verified against the V19 build)
 Package: com.axbet.app
 
-This application uses the following open-source and third-party components.
+This file records open-source and third-party components previously documented for AXBet. The exact dependency inventory for V19 has not been independently verified; maintainers should compare this list with the V19 build files before presenting it as a complete V19 attribution notice.
+
 We thank the authors and contributors of these projects.
 
 Android & Jetpack Libraries (Apache License 2.0)
